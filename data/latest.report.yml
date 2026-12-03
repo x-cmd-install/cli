@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.0.29"
   latestRelease: "v1.0.29"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:36:18Z
+  collectedAt: 2026-12-03T00:22:22Z
 timeline:
   created: 2026-03-25
   lastCommit: 2026-11-10
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-10
   lastPrerelease: 
 popularity:
-  star: 2245
+  star: 2247
   watcher: 12
   fork: 200
   release: 29
   contributor: 34
-  pullRequest: 227
+  pullRequest: 228
   issue: 84
 language:
   TypeScript: 887762
@@ -28,63 +28,63 @@ language:
 totalBytes: 888217
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 1
     mergedPR: 3
-    openPR: 5
+    openPR: 6
     closedIssue: 0
-    openIssue: 1
+    openIssue: 2
     commit: 3
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 2
     mergedPR: 13
-    openPR: 12
+    openPR: 13
     closedIssue: 0
-    openIssue: 4
+    openIssue: 5
     commit: 13
   last90d:
-    since: 2026-09-02
+    since: 2026-09-04
     release: 4
-    mergedPR: 17
-    openPR: 18
-    closedIssue: 3
-    openIssue: 10
+    mergedPR: 16
+    openPR: 19
+    closedIssue: 2
+    openIssue: 11
     commit: 22
   last180d:
-    since: 2026-06-04
+    since: 2026-06-06
     release: 12
     mergedPR: 59
-    openPR: 30
+    openPR: 31
     closedIssue: 15
     openIssue: 17
     commit: 81
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 29
     mergedPR: 147
-    openPR: 30
+    openPR: 31
     closedIssue: 65
     openIssue: 19
     commit: 284
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 29
     mergedPR: 147
-    openPR: 30
+    openPR: 31
     closedIssue: 65
     openIssue: 19
     commit: 415
 total:
   release: 29
   mergedPR: 147
-  openPR: 30
+  openPR: 31
   closedIssue: 65
   openIssue: 19
   commit: 415
 ---
 path: /home/runner/.x-repo/github.com/MiniMax-AI/cli
-collectedAt: 2026-12-01T18:36:19Z
+collectedAt: 2026-12-03T00:22:23Z
 loc:
   TypeScript:
     code: 22674
