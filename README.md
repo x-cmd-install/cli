@@ -14,11 +14,11 @@ x install cli
 
 ## Code insight
 
-Total: **24,066** lines of code across **191** files in the top 5 languages.
+Total: **24,105** lines of code across **191** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 22,674 | 658 | 2,849 | 170 |
+| TypeScript | 22,713 | 658 | 2,849 | 170 |
 | Json | 1,374 | 0 | 0 | 10 |
 | JavaScript | 18 | 0 | 1 | 1 |
 | Markdown | 0 | 1,106 | 467 | 10 |
@@ -32,26 +32,26 @@ Total: **24,066** lines of code across **191** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.29` (2026-11-10)
-- **Last commit**: 2026-11-10
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 2,247 · **Forks**: 200 · **Open issues**: 84 · **Contributors**: 34
+- **Stars**: 2,253 · **Forks**: 200 · **Open issues**: 84 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 147 · **Open PRs**: 31 · **Closed issues**: 65 · **Open issues**: 19 · **Commits**: 415
+- **Releases**: 29 · **Merged PRs**: 148 · **Open PRs**: 31 · **Closed issues**: 65 · **Open issues**: 19 · **Commits**: 416
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 1 | 3 | 6 | 0 | 2 | 3 |
-| last60d | 2026-10-04 | 2 | 13 | 13 | 0 | 5 | 13 |
-| 90d | 2026-09-04 | 4 | 16 | 19 | 2 | 11 | 22 |
-| last180d | 2026-06-06 | 12 | 59 | 31 | 15 | 17 | 81 |
-| 360d | 2025-12-08 | 29 | 147 | 31 | 65 | 19 | 284 |
-| last720d | 2024-12-13 | 29 | 147 | 31 | 65 | 19 | 415 |
+| 30d | 2026-11-04 | 1 | 4 | 6 | 0 | 2 | 4 |
+| last60d | 2026-10-05 | 2 | 14 | 13 | 0 | 4 | 14 |
+| 90d | 2026-09-05 | 4 | 16 | 19 | 2 | 11 | 23 |
+| last180d | 2026-06-07 | 12 | 60 | 31 | 15 | 17 | 82 |
+| 360d | 2025-12-09 | 29 | 148 | 31 | 65 | 19 | 285 |
+| last720d | 2024-12-14 | 29 | 148 | 31 | 65 | 19 | 416 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for cli lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:22:30Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:34:25Z._
